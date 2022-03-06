@@ -1,0 +1,8 @@
+The importance of developing new drugs cannot be stressed enough. Drugs that have been on the market for a long time are becoming less effective and new ones need to be developed. It is important that we explore all possible options for developing these drugs to ensure that we are not running out of options in the future.
+
+There are many methods for discovering new drugs, but the most popular one is high-throughput screening. This method has been around since the 1980s and it has helped discover many different types of drugs, including antibiotics, antivirals, antifungals, antipsychotics and antidepressants. So [A blog about pharmaceutical quality control](https://pharmaegg.com/), quality assurance, microbiology, production and regulatory updates provided by regulatory agencies will be helpful in this regard.
+It is also one of the most regulated industries in the world. However, it is not immune to criticism. In recent years, there have been criticisms about the lack of new drugs coming to market.
+
+One of the main reasons why there are not many new drugs coming out on the market is because it takes a lot of time, money and research to bring a drug from concept to market. The average cost for developing a single drug ranges from $1 billion to $5 billion and it can take up to 10 years before that drug makes it onto pharmacy shelves.
+
+This article explores some of the reasons why we are not seeing more new drugs being developed as well as some possible solutions for this issue.
